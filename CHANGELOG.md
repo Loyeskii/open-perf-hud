@@ -1,5 +1,16 @@
 # Changelog
 
+## [1.5.0] - 2026-12-07
+
+### Changed
+
+- Expand HUD placement from four corners to nine screen positions.
+- Allow custom pixel offsets beyond the previous 9,999-pixel limit.
+
+### Added
+
+- Show a live warning when the HUD extends beyond the current monitor while still applying and saving the offset.
+
 ## [1.4.1] - 2026-10-25
 
 ### Fixed
@@ -61,6 +72,7 @@ _First release: single 4 MB exe, no installer, no dependencies. Windows 10/11 x6
 - Add an always-on-top, click-through overlay with per-pixel alpha showing FPS of the focused app (from ETW present events, no injected DLL), CPU %, RAM, GPU %, VRAM and GPU temperature
 - Add tray menu, `CTRL+SHIFT+O` hotkey, single instance, and settings saved to `config.json` next to the exe
 
+[1.5.0]: https://github.com/Loyeskii/open-perf-hud/releases/tag/v1.5.0
 [1.4.1]: https://github.com/Icaruk/open-perf-hud/releases/tag/v1.4.1
 [1.4.0]: https://github.com/Icaruk/open-perf-hud/releases/tag/v1.4.0
 [1.3.1]: https://github.com/Icaruk/open-perf-hud/releases/tag/v1.3.1
